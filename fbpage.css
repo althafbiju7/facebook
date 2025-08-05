@@ -1,0 +1,57 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+.mparent{
+    display: flex;
+    background-color: #3b5998;
+    height: 80px;
+}
+
+.parent{
+    margin-left: 800px;
+    margin-top: 10px;
+    color: white;
+}
+
+.mparent h1{
+    color: white;
+    margin-top: 20px;
+    margin-left: 100px;
+}
+
+button{
+    background-color: #3b5998;
+    color: white;
+    width: 70px;
+}
+
+.box .pbox{
+    width: 330px;
+}
+
+span{
+    color: blue;
+}
+
+.formbox{
+    margin-left: 100px;
+}
+
+.shead{
+    margin-left: 100px;
+}
+
+.smhead{
+    margin-top: 60px;
+}
+
+.imageclass{
+    margin-top: 100px;
+    margin-left: 100px;
+}
+
+.maindiv{
+    display: flex;
+}

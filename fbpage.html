@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./fbpage.css">
+    <link rel="stylesheet" href="">
+</head>
+
+<body>
+    <div class="mparent">
+        <div>
+            <h1 class="heading">Facebook</h1>
+        </div>
+        <form>
+            <div class="parent">
+                <table>
+                    <tr>
+                        <td><label for="">Email or phone no</label></td>
+                        <td><label for="">Password</label></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><button>Login in</button></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>Forget password</td>
+                    </tr>
+                </table>
+            </div>
+        </form>
+    </div>
+
+        <div class="maindiv">
+
+            <div class="imageclass">
+                <h2 style="color: #3b5998;">Facebook Helps you to connect and share with the<br> people in your life
+                </h2><br>
+                <img src="./image fb/fdimg.jpg" alt="">
+            </div>
+
+            <div class="smhead">
+                <div class="shead">
+                    <form onsubmit="handleform(event)">
+                    <h1>Create an Account</h1>
+                    <h3>It's quick and Easy</h3>
+                </div>
+                <div class="formbox">
+                    <div class="box">
+                        <!-- <form onsubmit="handleform(event)"> -->
+                        <br>
+                        <input type="text" placeholder="First Name" id="uname">
+                        <span id="unamespan"></span>
+                        <!-- <input type="text" placeholder="Second Name"> -->
+                        <br><br>
+                        <input type="text" placeholder="Mobile No or Email Address" class="pbox" id="pmail">
+                         <span id="pmailspan"></span>
+                        <br><br>
+                        <input type="password" placeholder="New Password" class="pbox" id="upswd">
+                         <span id="upswdspan"></span>
+                    </div>
+                    <div>
+                        <br>
+                        <p>Birthday</p>
+                        <br><input type="date">
+                        <br><br>
+                        <p>Gender</p><br><input type="radio"> Female
+                        <input type="radio"> Male
+                        <input type="radio"> Other
+                        <br>
+                        <br>
+                        <p>We at Meta want you to understand what information we collect, <br>That's why we encourage
+                            you to read our <span>Privacy Policy.</span> <br>This helps you use in the way that's right
+                            for you.</p>
+                        <br>
+                        <button type="submit"
+                            style="background-color: green; color: black; height: 30px; width: 90px; border-radius: 10px;">Sign
+                            Up</button>
+                    </div>
+                </div>
+            </form>
+            </div>
+        </div>
+
+    <script src="./fbpage.js">
+
+    </script>
+
+</body>
+</html>
